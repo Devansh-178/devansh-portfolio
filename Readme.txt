@@ -1,6 +1,2 @@
-Thanks for downloading this template!
 
-Template Name: Style
-Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
-Author: BootstrapMade.com
-License: https://bootstrapmade.com/license/
+Personal portfolio website built with HTML, CSS, Bootstrap and JavaScript — showcasing my skills, education, projects, and certifications.
